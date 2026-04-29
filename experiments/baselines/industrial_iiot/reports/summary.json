@@ -1,0 +1,24 @@
+{
+  "application": "industrial_iiot",
+  "architecture": {
+    "summary": "redundant CPU/control chiplets, IO aggregation chiplet, NPU anomaly-detection chiplet, and memory chiplet on a 6x6 mesh",
+    "grid_width": 6,
+    "chiplets": [
+      "io-gateway",
+      "cpu-control-a",
+      "cpu-control-b",
+      "npu-anomaly",
+      "memory-log"
+    ]
+  },
+  "requirements": "deterministic gateway aggregation, control-loop traffic, and reliability-oriented communication",
+  "final_cycle": 556,
+  "round_cycles": [
+    556,
+    556,
+    556
+  ],
+  "transactions": 3,
+  "traffic_flits": 91,
+  "delay_records": 3
+}

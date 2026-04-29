@@ -1,0 +1,17 @@
+{
+  "application": "industrial_iiot",
+  "requirements": "deterministic gateway aggregation, control-loop traffic, and reliability-oriented communication",
+  "architecture": {
+    "summary": "redundant CPU/control chiplets, IO aggregation chiplet, NPU anomaly-detection chiplet, and memory chiplet on a 6x6 mesh",
+    "grid_width": 6,
+    "chiplets": ["io-gateway", "cpu-control-a", "cpu-control-b", "npu-anomaly", "memory-log"]
+  },
+  "network": {
+    "base_latency": 12,
+    "hop_latency": 4,
+    "flit_latency": 2,
+    "receive_overhead": 3,
+    "ack_latency": 3
+  },
+  "notes": "This baseline models heavier, more deterministic gateway-to-control and logging traffic. Latency parameters are intentionally more conservative than the edge baseline to reflect reliability and isolation overhead."
+}

@@ -1,9 +1,14 @@
 
 cmake_minimum_required(VERSION 3.15)
-enable_language(CUDA)
+
+option(LEGOSIM_ENABLE_CUDA "Build CUDA helper targets when a CUDA toolkit is available" ON)
 
 # Project name.
-project(interchiplet LANGUAGES CUDA CXX)
+if(LEGOSIM_ENABLE_CUDA)
+    project(interchiplet LANGUAGES CUDA CXX)
+else()
+    project(interchiplet LANGUAGES CXX)
+endif()
 
 # Set build type to Debug
 set(CMAKE_BUILD_TYPE Debug)
@@ -22,10 +27,9 @@ include_directories(includes)
 # Import library
 # find cppzmq wrapper, installed by make of cppzmq
 find_package(Boost REQUIRED COMPONENTS
-    system
     filesystem
-    program_options
 )
+include_directories(${Boost_INCLUDE_DIRS})
 
 # Static library: interchiplet_c
 add_library(interchiplet_c STATIC

@@ -1,0 +1,39 @@
+phase1:
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "write", "--src", "0,0", "--dst", "1,0", "--cycle", "100", "--bytes", "512", "--compute", "20"]
+    log: "camera_to_dsp.write.log"
+    is_to_stdout: false
+    clock_rate: 1
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "read", "--src", "0,0", "--dst", "1,0", "--cycle", "104", "--bytes", "512"]
+    log: "camera_to_dsp.read.log"
+    is_to_stdout: false
+    clock_rate: 1
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "write", "--src", "1,0", "--dst", "2,0", "--cycle", "180", "--bytes", "1024", "--compute", "40"]
+    log: "dsp_to_npu.write.log"
+    is_to_stdout: false
+    clock_rate: 1
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "read", "--src", "1,0", "--dst", "2,0", "--cycle", "188", "--bytes", "1024"]
+    log: "dsp_to_npu.read.log"
+    is_to_stdout: false
+    clock_rate: 1
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "write", "--src", "2,0", "--dst", "3,0", "--cycle", "280", "--bytes", "256", "--compute", "60"]
+    log: "npu_to_gpu.write.log"
+    is_to_stdout: false
+    clock_rate: 1
+  - cmd: "$SIMULATOR_ROOT/experiments/workloads/synthetic_chiplet.py"
+    args: ["--mode", "read", "--src", "2,0", "--dst", "3,0", "--cycle", "290", "--bytes", "256"]
+    log: "npu_to_gpu.read.log"
+    is_to_stdout: false
+    clock_rate: 1
+phase2:
+  - cmd: "$SIMULATOR_ROOT/experiments/tools/delay_model.py"
+    args: ["--bench", "../bench.txt", "--out", "../delayInfo.txt", "--profile", "$BENCHMARK_ROOT/profile.json"]
+    log: "delay_model.log"
+    is_to_stdout: false
+    clock_rate: 1
+bench_file: "./bench.txt"
+delayinfo_file: "./delayInfo.txt"

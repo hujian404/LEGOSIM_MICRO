@@ -7,6 +7,8 @@
 #include <sys/wait.h>
 
 #include <ctime>
+#include <limits.h>
+#include <string>
 #include <vector>
 
 #include "benchmark_yaml.h"
@@ -15,6 +17,14 @@
 #include "spdlog/spdlog.h"
 
 int flit_num = 2;  // Default flit size is 2*8 bytes
+
+std::string current_working_dir() {
+    char cwd[PATH_MAX];
+    if (getcwd(cwd, sizeof(cwd)) == NULL) {
+        return "";
+    }
+    return std::string(cwd);
+}
 /**
  * @brief Data structure of process configuration.
  */
@@ -211,7 +221,7 @@ void* bridge_thread(void* __args_ptr) {
             }
         }
 
-        std::cout << "CWD: " << get_current_dir_name() << std::endl;
+        std::cout << "CWD: " << current_working_dir() << std::endl;
 
         // Build arguments.
         int argc = proc_struct->m_args.size();
@@ -435,7 +445,7 @@ int main(int argc, const char* argv[]) {
             if (chdir(options.m_cwd.c_str()) < 0) {
                 perror("chdir");
             }
-            spdlog::info("Change working directory {}.", get_current_dir_name());
+            spdlog::info("Change working directory {}.", current_working_dir());
         }
     }
 

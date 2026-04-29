@@ -1,0 +1,17 @@
+{
+  "application": "edge_aiot",
+  "requirements": "low-latency local inference with moderate sensor bandwidth",
+  "architecture": {
+    "summary": "2 CPU control chiplets, 1 NPU inference chiplet, 1 lightweight GPU/DSP chiplet on a 6x6 mesh",
+    "grid_width": 6,
+    "chiplets": ["cpu-control", "sensor-dsp", "npu-inference", "gpu-postprocess"]
+  },
+  "network": {
+    "base_latency": 8,
+    "hop_latency": 3,
+    "flit_latency": 1,
+    "receive_overhead": 2,
+    "ack_latency": 2
+  },
+  "notes": "This baseline favors short-hop placement for camera/sensor preprocessing, NPU inference, and post-processing. The synthetic load keeps traffic small so the complete InterChiplet report path runs quickly."
+}

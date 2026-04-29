@@ -1,4 +1,5 @@
 .vscode
+.DS_Store
 *.o
 
 interchiplet/bin
@@ -6,3 +7,7 @@ interchiplet/lib
 interchiplet/build
 
 gpgpu-sim_distribution_backup
+
+experiments/baselines/*/proc_r*/
+experiments/baselines/*/bench.txt
+experiments/baselines/*/delayInfo.txt

@@ -1,0 +1,23 @@
+{
+  "application": "edge_aiot",
+  "architecture": {
+    "summary": "2 CPU control chiplets, 1 NPU inference chiplet, 1 lightweight GPU/DSP chiplet on a 6x6 mesh",
+    "grid_width": 6,
+    "chiplets": [
+      "cpu-control",
+      "sensor-dsp",
+      "npu-inference",
+      "gpu-postprocess"
+    ]
+  },
+  "requirements": "low-latency local inference with moderate sensor bandwidth",
+  "final_cycle": 356,
+  "round_cycles": [
+    356,
+    356,
+    356
+  ],
+  "transactions": 3,
+  "traffic_flits": 59,
+  "delay_records": 3
+}

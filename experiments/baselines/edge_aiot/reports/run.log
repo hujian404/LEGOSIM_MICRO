@@ -1,0 +1,47 @@
+[2026-04-29 19:38:34.094] [info] ==== LegoSim Chiplet Simulator ====
+[2026-04-29 19:38:34.094] [info] Change working directory /home/hujian/LEGOSIM_MICRO/experiments/baselines/edge_aiot.
+[2026-04-29 19:38:34.099] [info] Load benchmark configuration from /home/hujian/LEGOSIM_MICRO/experiments/baselines/edge_aiot/benchmark.yml.
+[2026-04-29 19:38:34.099] [info] **** Round 1 Phase 1 ****
+[2026-04-29 19:38:34.099] [info] Load 0 delay records.
+[2026-04-29 19:38:34.100] [info] Start simulation process 841979. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.100] [info] Start simulation process 841981. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.101] [info] Start simulation process 841982. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.101] [info] Start simulation process 841983. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.102] [info] Start simulation process 841984. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.102] [info] Start simulation process 841985. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.148] [info] Simulation process 841979 terminate with status = 0.
+[2026-04-29 19:38:34.155] [info] Simulation process 841982 terminate with status = 0.
+[2026-04-29 19:38:34.155] [info] Simulation process 841981 terminate with status = 0.
+[2026-04-29 19:38:34.155] [info] Simulation process 841984 terminate with status = 0.
+[2026-04-29 19:38:34.155] [info] Simulation process 841983 terminate with status = 0.
+[2026-04-29 19:38:34.155] [info] Simulation process 841985 terminate with status = 0.
+[2026-04-29 19:38:34.156] [info] All process has exit.
+[2026-04-29 19:38:34.156] [info] Dump 3 bench records.
+[2026-04-29 19:38:34.156] [info] Benchmark elapses 356 cycle.
+[2026-04-29 19:38:34.156] [info] **** Round 1 Phase 2 ***
+[2026-04-29 19:38:34.156] [info] Start simulation process 841987. Command: /home/hujian/LEGOSIM_MICRO/experiments/tools/delay_model.py
+[2026-04-29 19:38:34.202] [info] Simulation process 841987 terminate with status = 0.
+[2026-04-29 19:38:34.203] [info] All process has exit.
+[2026-04-29 19:38:34.203] [info] Round 1 elapses 0d 0h 0m 0s.
+[2026-04-29 19:38:34.203] [info] **** Round 2 Phase 1 ****
+[2026-04-29 19:38:34.203] [info] Load 3 delay records.
+[2026-04-29 19:38:34.203] [info] Start simulation process 841992. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.204] [info] Start simulation process 841994. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.204] [info] Start simulation process 841996. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.205] [info] Start simulation process 841997. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.205] [info] Start simulation process 841998. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.206] [info] Start simulation process 841999. Command: /home/hujian/LEGOSIM_MICRO/experiments/workloads/synthetic_chiplet.py
+[2026-04-29 19:38:34.249] [info] Simulation process 841992 terminate with status = 0.
+[2026-04-29 19:38:34.258] [info] Simulation process 841996 terminate with status = 0.
+[2026-04-29 19:38:34.258] [info] Simulation process 841994 terminate with status = 0.
+[2026-04-29 19:38:34.258] [info] Simulation process 841997 terminate with status = 0.
+[2026-04-29 19:38:34.271] [info] Simulation process 841998 terminate with status = 0.
+[2026-04-29 19:38:34.271] [info] Simulation process 841999 terminate with status = 0.
+[2026-04-29 19:38:34.271] [info] All process has exit.
+[2026-04-29 19:38:34.271] [info] Dump 3 bench records.
+[2026-04-29 19:38:34.271] [info] Benchmark elapses 356 cycle.
+[2026-04-29 19:38:34.271] [info] Difference related to pervious round is 0%.
+[2026-04-29 19:38:34.271] [info] Quit simulation because simulation cycle has converged.
+[2026-04-29 19:38:34.271] [info] **** End of Simulation ****
+[2026-04-29 19:38:34.271] [info] Benchmark elapses 356 cycle.
+[2026-04-29 19:38:34.271] [info] Simulation elapseds 0d 0h 0m 0s.
